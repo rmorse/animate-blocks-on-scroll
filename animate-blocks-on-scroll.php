@@ -3,7 +3,7 @@
  * Plugin Name: Animate Blocks On Scroll
  * Description: Adds a custom panel to the block inspector for adding scroll animations.
  * Version: 1.1.0
- * Author: Your Name
+ * Author: Ross Morsali
  * License: GPL v2 or later
  */
 
